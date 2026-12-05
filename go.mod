@@ -1,6 +1,6 @@
 module example.com/go-app
 
-go 1.24.2
+go 1.26.11
 
 require (
 	maragu.dev/gomponents v1.4.0
